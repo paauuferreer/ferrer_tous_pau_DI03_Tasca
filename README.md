@@ -4,7 +4,10 @@ Component JavaBean de Swing i formulari de prova per a la pràctica de Desenvolu
 
 ## Provar el rellotge
 
-Obre la carpeta del projecte amb **File → Open Project** a NetBeans. Fes clic amb el botó dret sobre `FormulariProva.java` i tria **Run File**.
+1. Obre la carpeta del projecte amb **File → Open Project** a NetBeans.
+2. Fes **Build Project** una vegada per compilar el JavaBean del rellotge.
+3. Obre `FormulariProva.java` i selecciona **Design** per editar el formulari Swing al GUI Builder. NetBeans llegeix `FormulariProva.form`, que es troba al costat del fitxer Java.
+4. Fes clic amb el botó dret sobre `FormulariProva.java` i tria **Run File** per provar el rellotge.
 
 També pots compilar i executar el projecte des d'un terminal amb Maven:
 
